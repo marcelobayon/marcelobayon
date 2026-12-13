@@ -1,60 +1,52 @@
-Marcelo Bayon
-Independent Research Engineer · Operations Leader · Entrepreneur
-Salt Lake City, Utah
+# Hi, I'm Marcelo Bayon
 
-Current Research
-SECD-CRF — Stochastic Electron Cascade Defect Predictor
-Patent Pending · Open Source Python · No Lab Required
+**Software Developer · Salesforce & Omnistudio · Internal Tools & Automation**
+Salt Lake City, UT · Open to full-time roles (SLC or remote)
 
-I am the creator and lead developer of SECD-CRF, a novel algorithm for predicting manufacturing defects in EUV (Extreme Ultraviolet) lithography — the process used to fabricate chips at the 3nm and 5nm scale.
+I turn messy real-world operations into reliable software. I started in operations and sales, taught myself to code, and have spent the last several years building the tools teams actually run on — a Salesforce/Omnistudio platform for a state laboratory system, a dozen-plus internal apps at Amazon, and live products of my own in lending and real estate.
 
-The problem it solves:
-At advanced semiconductor nodes, light behaves like individual particles landing randomly. This randomness causes defects that are unpredictable with current tools unless you run expensive full-physics simulations or build actual test chips. SECD-CRF predicts those defect locations from chip layout files alone, on commodity hardware, in seconds.
+---
 
-What makes it novel:
-Physics-informed Monte Carlo simulation of EUV photon absorption and secondary electron scattering
-A non-Gaussian blur kernel K(r) = A·exp(-r/λ)·(1 + B·r²) derived from measured secondary electron range in photoresist (~5nm) — not a fitted Gaussian approximation
-Conditional Random Fields (CRFs) with edge potentials derived from that physics kernel, encoding spatial defect correlations between neighboring layout pixels
-Direct inference from GDSII layout without requiring full Monte Carlo at runtime
+## What I've built professionally
 
-Current stage: Stage 1 (photon absorption Monte Carlo) is complete, tested, and publicly available. Stage 2 (electron blur kernel) is in active development.
-→ secd-crf repository
+**State of Utah — Department of Agriculture & Food** · *Salesforce / Omnistudio platform owner*
+- Led the Salesforce integration and migration for laboratory data — custom objects, automation, and flows for testing results and inventory across multiple lab teams
+- Built Lightning Web Components for the Inventory Control System (seed-to-sale tracking for Utah's medical cannabis program) with real-time validation
+- Shipped 15+ continuously deployed internal apps (Apps Script/JavaScript + Omnistudio) forming a decoupled lab inventory management system
+- Introduced Docker-based CI/CD; supported 55 users across analysts and senior engineers
 
-Background
-My path to semiconductor research is unconventional — and I think that's a strength.
-I spent a decade in operations leadership and entrepreneurship, which taught me how to translate complex systems into simple, actionable models. I've coached teams using behavioral frameworks like PACE and Neuro-Linguistic Programming. I've built financial products for real estate professionals. I've run my own companies.
-What those experiences share with physics-informed algorithm development: you are always building a model of reality — deciding what to include, what to simplify, and what the output needs to tell a decision-maker. The domain changes. The thinking doesn't.
-I currently work in the mortgage industry providing loan products for domestic and foreign nationals business owners acquiring residential properties in the US. 
-I'm a lifelong autodidact. My current areas of active study are semiconductor physics, probabilistic graphical models, scientific computing, and grant writing for deep-tech commercialization.
+**Amazon** · *Fleet Asset Specialist — built the team's software*
+- Built and maintained 11 internal tools for Transportation Operations — smart yard map, end-of-day reporting, process automation
+- Redshift + QuickSight dashboards that cut manual report-creation time by roughly half
 
-Technical Work
-SECD-CRF (active)
-EUV stochastic defect prediction · Python, NumPy, SciPy, Matplotlib · Patent Pending
-Mortgage + Real Estate Tools
-Financial modeling, income reliability scoring, SaaS tooling for real estate professionals
+**Earlier:** real-time patient-vitals dashboard (Node.js) for a Bluetooth medical device startup · AR plug-in for iOS/Android (Unity, C#, Swift) · ShipStation/HSN order-sync integration (Node, Express)
 
-What I'm Working Toward
+---
 
-Publishing SECD-CRF Stages 2–4 and submitting to arXiv and SPIE
-Filing a USPTO Provisional Patent Application on the SECD-CRF algorithm
-Submitting a DOE or NSF SBIR Phase I application for stochastic defect modeling tooling
-Building academic collaborations at U of U, BYU, or USU for co-investigator partnerships
-Establishing SECD-CRF as an open validation baseline for the semiconductor research community
+## Independent projects
 
-Open to Collaboration
+Built to learn by shipping — each one a working app on a real problem in finance or real estate.
 
-Semiconductor process engineers and EDA researchers
-Computational physicists working in nanoscale manufacturing
-University researchers pursuing EUV modeling (SBIR co-investigator conversations welcome)
-Entrepreneurs and engineers building in deep tech
-The LATINX engineering and entrepreneurship community
+| Project | What it does | Stack | Status |
+|---|---|---|---|
+| **[Ground Stasis](https://groundstasis.com)** | Flags when lender-funded construction sites appear to stall, using Sentinel-2 satellite imagery | Next.js, TypeScript | Live |
+| **[NorthReserve](https://northreserve.org)** | Financial self-assessment and decision engine with a 3D / AR results visualization | JavaScript, Three.js, model-viewer | Live |
+| **Mitig8 AI** | Income analysis for self-employed mortgage borrowers | [STACK] | In progress |
+| **[SECD-CRF](https://github.com/marcelobayon/secd-crf)** | Research project: physics-informed Monte Carlo + conditional random fields to predict EUV lithography defects from layout files | Python, NumPy, SciPy | Stage 1 public |
 
+---
 
-Values
-Integrity · Tenacity · Perpetual improvement · Moxie
-I am a strategic thinker with a track record of building things that didn't exist before — in business and now in research. I believe the best technical work is explainable to anyone, defensible under scrutiny, and useful in the real world.
+## Tech
 
-Contact
-📧 Marcelo.Bayon1987@gmail.com 
-📞 801-971-4338
-📍 Salt Lake City, Utah
+**Salesforce:** Apex · LWC / Aura · Omnistudio (FlexCards, OmniScripts, Integration Procedures) · MuleSoft · Trailhead 45,000+ points
+**Languages:** JavaScript / TypeScript · Python · SQL · C# · Swift
+**Cloud & data:** AWS (Redshift, RDS, QuickSight, EC2) · Node.js · REST & OAuth 2.0 · Google Apps Script · MongoDB / Firebase
+**Practice:** Docker · CI/CD · TDD · Agile (Scrum, Jira)
+
+---
+
+## Also
+
+Bilingual English / Spanish · Licensed mortgage loan officer (NMLS #1851997) — real domain knowledge for fintech and lending · Author of three books on real estate and marketing · Founded and ran Utah Taco Fest for four years
+
+📧 Marcelo.Bayon1987@gmail.com · [LinkedIn]([LINKEDIN URL]) · [marcelobayon.com](https://marcelobayon.com)
